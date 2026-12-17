@@ -56,7 +56,7 @@ export default async function PokemonDetailPage({
         </div>
       </div>
 
-      {/* Contenu principal */}
+      {}
       <div className="mx-auto max-w-5xl bg-white px-4 py-8 shadow-sm sm:px-8">
         <h1 className="mb-8 text-center text-3xl font-bold text-[#212121] sm:text-4xl">
           {pokemon.name}{" "}
@@ -66,7 +66,7 @@ export default async function PokemonDetailPage({
         </h1>
 
         <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
-          {/* Colonne gauche : Image + Stats de base */}
+          {}
           <div className="space-y-6">
             <div className="relative aspect-square w-full overflow-hidden rounded-lg bg-[#F2F2F2]">
               <Image
@@ -105,7 +105,7 @@ export default async function PokemonDetailPage({
             </div>
           </div>
 
-          {/* Colonne droite : Description + Carte bleue + Type + Faiblesses */}
+          {}
           <div className="space-y-6">
             <p className="text-lg leading-relaxed text-[#212121]">
               {pokemon.description}
@@ -185,7 +185,7 @@ export default async function PokemonDetailPage({
           </div>
         </div>
 
-        {/* Section Évolutions */}
+        {}
         {pokemon.evolutions.length > 0 && (
           <section className="mt-12 rounded-lg bg-[#424242] p-6 text-white">
             <h2 className="mb-6 text-xl font-bold">Évolutions</h2>
@@ -239,7 +239,7 @@ export default async function PokemonDetailPage({
           </section>
         )}
 
-        {/* Bouton retour */}
+        {}
         <div className="mt-8 flex justify-end">
           <Link
             href="/"
