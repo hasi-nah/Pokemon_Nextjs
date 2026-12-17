@@ -31,8 +31,8 @@ export interface PokemonDetail {
   image: string;
   description: string;
   category: string;
-  height: number; // en mètres
-  weight: number; // en kg
+  height: number; 
+  weight: number;
   abilities: string[];
   types: string[];
   weaknesses: string[];

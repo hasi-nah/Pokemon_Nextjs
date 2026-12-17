@@ -330,9 +330,6 @@ function buildFallbackDetail(id: number): PokemonDetail {
   };
 }
 
-/**
- * Récupère un bloc de 100 Pokémon pour la pagination (Serveur)
- */
 export async function getPokemonPage(page: number): Promise<{
   items: PokemonListItem[];
   totalPages: number;
@@ -393,9 +390,6 @@ export async function getPokemonPage(page: number): Promise<{
   }
 }
 
-/**
- * Récupère les détails complets d'un Pokémon (ex: Tortank N° 9)
- */
 export async function getPokemonDetail(
   id: number
 ): Promise<PokemonDetail | null> {

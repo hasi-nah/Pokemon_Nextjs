@@ -27,7 +27,6 @@ export default function PokedexClient({
 
   const normalizedQuery = query.trim().toLowerCase();
 
-  // Suggestions d'autocomplétion (comme sur la capture d'écran)
   const suggestions = useMemo(() => {
     if (!normalizedQuery) return [];
     return initialItems
@@ -39,7 +38,6 @@ export default function PokedexClient({
       .slice(0, 6);
   }, [initialItems, normalizedQuery]);
 
-  // Liste filtrée et triée
   const displayedItems = useMemo(() => {
     const filtered = normalizedQuery
       ? initialItems.filter(
@@ -75,7 +73,7 @@ export default function PokedexClient({
 
   return (
     <div>
-      {/* Bandeau de recherche sombre (sans le bouton Surprise !) */}
+      {}
       <section className="bg-[#313131] text-white">
         <div className="mx-auto grid max-w-5xl grid-cols-1 gap-6 px-4 py-8 md:grid-cols-2 md:items-center">
           <div className="relative">
@@ -139,7 +137,7 @@ export default function PokedexClient({
         </div>
       </section>
 
-      {/* Barre de tri uniquement (sans le bouton Surprise !) */}
+      {}
       <section className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-4 px-4 py-6">
         <p className="text-sm font-medium text-slate-600">
           Page <span className="font-bold text-slate-900">{currentPage}</span>{" "}
@@ -169,7 +167,7 @@ export default function PokedexClient({
         </div>
       </section>
 
-      {/* Grille des Pokémon */}
+      {}
       <section className="mx-auto max-w-5xl px-4 pb-10">
         {displayedItems.length === 0 ? (
           <div className="rounded-lg bg-white p-10 text-center text-slate-600 shadow-sm">
@@ -183,7 +181,7 @@ export default function PokedexClient({
           </div>
         )}
 
-        {/* Pagination par blocs de 100 */}
+        {}
         <nav
           aria-label="Pagination du Pokédex"
           className="mt-10 flex flex-wrap items-center justify-center gap-2"
